@@ -1,6 +1,6 @@
 cask "nullplayer" do
-  version "0.35.4"
-  sha256 "bf9e2d993e48de10d6ba3d1c8f8fea239eb8d3d1e0c020192d9b081396a40a37"
+  version "0.36.0"
+  sha256 "c3f7bbd4a76091d868e5887285fb2a8941d4ec39ce4d9cb6337d4a00af43be5b"
 
   url "https://github.com/ad-repo/nullplayer/releases/download/#{version}/NullPlayer-#{version}.dmg"
   name "NullPlayer"
