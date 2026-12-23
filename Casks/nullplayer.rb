@@ -16,14 +16,6 @@ cask "nullplayer" do
 
   app "NullPlayer.app"
 
-  # App is ad-hoc signed (not notarized). Strip quarantine so Gatekeeper
-  # does not block first launch. Remove this block once notarization ships.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args: ["-cr", "{{appdir}}/NullPlayer.app"],
-        sudo: false
-  end
-
   zap trash: [
     "~/Library/Application Support/NullPlayer",
     "~/Library/Caches/com.nullplayer.app",
