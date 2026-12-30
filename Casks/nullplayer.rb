@@ -1,8 +1,8 @@
 cask "nullplayer" do
   arch intel: "-Intel"
 
-  version "1.1.1"
-  sha256 arm: "169ff4e64c9e74a3588b94a5406ef001843c0d0f8368e59561feeec85116d30d", intel: "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.2.0"
+  sha256 arm: "38e02c2d8d4f15c7d4441ef853f9a7c83317df3016c3f7f4b466bbfeff124c24", intel: "477de7f10e5fd653d023c9045e72ca17ec940945aa38a438f77334f40295eace"
 
   url "https://github.com/ad-repo/nullplayer/releases/download/#{version}/NullPlayer-#{version}#{arch}.dmg"
   name "NullPlayer"
